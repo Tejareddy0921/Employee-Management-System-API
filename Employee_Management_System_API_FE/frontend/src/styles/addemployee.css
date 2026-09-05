@@ -1,0 +1,138 @@
+.employee-form-page {
+  display: grid;
+  min-height: calc(100vh - 74px);
+  place-items: start center;
+  padding: 52px 20px 64px;
+}
+
+.employee-form-card {
+  width: min(100%, 760px);
+  padding: clamp(28px, 5vw, 44px);
+  border: 1px solid #dce5eb;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 16px 36px rgba(36, 58, 72, 0.09);
+}
+
+.employee-form-eyebrow {
+  margin: 0 0 7px;
+  color: #176079;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.employee-form-card h1 {
+  margin: 0;
+  color: #172b3a;
+  font-size: clamp(1.8rem, 4vw, 2.35rem);
+  letter-spacing: -0.04em;
+}
+
+.employee-form-description {
+  margin: 10px 0 30px;
+  color: #62717d;
+  line-height: 1.55;
+}
+
+.employee-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px 18px;
+}
+
+.employee-form label {
+  display: grid;
+  gap: 7px;
+  color: #334954;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.employee-form input {
+  width: 100%;
+  min-height: 45px;
+  padding: 10px 12px;
+  border: 1px solid #cbd8df;
+  border-radius: 8px;
+  outline: none;
+  color: #172b3a;
+  background: #ffffff;
+  font: inherit;
+  font-weight: 400;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.employee-form input::placeholder {
+  color: #94a4ad;
+}
+
+.employee-form input:focus {
+  border-color: #176079;
+  box-shadow: 0 0 0 4px rgba(23, 96, 121, 0.12);
+}
+
+.employee-form button {
+  grid-column: 1 / -1;
+  min-height: 47px;
+  margin-top: 6px;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  background: #176079;
+  box-shadow: 0 8px 17px rgba(23, 96, 121, 0.18);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.employee-form button:hover:not(:disabled) {
+  background: #104d63;
+  transform: translateY(-1px);
+}
+
+.employee-form button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.edit-employees-link {
+  grid-column: 1 / -1;
+  color: #176079;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.edit-employees-link:hover {
+  color: #104d63;
+  text-decoration: underline;
+}
+
+.employee-form-error {
+  margin: 0 0 20px;
+  padding: 11px 13px;
+  border: 1px solid #f4c7c3;
+  border-radius: 8px;
+  color: #a52a22;
+  background: #fff4f3;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .employee-form-page {
+    padding: 32px 14px 44px;
+  }
+
+  .employee-form-card {
+    border-radius: 12px;
+  }
+
+  .employee-form {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
